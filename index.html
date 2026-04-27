@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FibroHealth — Virtual Fibromyalgia Clinic</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-icon">✦</span>
+        FibroHealth
+      </a>
+      <nav class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#team">Our Team</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#book" class="btn btn-primary nav-cta">Book Free Consult</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <span class="badge">Virtual Care · Available Nationwide</span>
+        <h1>Expert Fibromyalgia Care, From the Comfort of Home</h1>
+        <p>FibroHealth connects you with board-certified specialists who understand fibromyalgia — not just the symptoms, but the life it affects. Get compassionate, science-backed care without leaving home.</p>
+        <div class="hero-actions">
+          <a href="#book" class="btn btn-primary btn-lg">Book a Free Consultation</a>
+          <a href="#how-it-works" class="btn btn-ghost btn-lg">See How It Works</a>
+        </div>
+        <div class="trust-bar">
+          <div class="trust-item"><strong>1,200+</strong><span>Patients Helped</span></div>
+          <div class="trust-divider"></div>
+          <div class="trust-item"><strong>8+</strong><span>Specialists</span></div>
+          <div class="trust-divider"></div>
+          <div class="trust-item"><strong>50 States</strong><span>Covered</span></div>
+          <div class="trust-divider"></div>
+          <div class="trust-item"><strong>4.9★</strong><span>Patient Rating</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-card">
+          <div class="hero-card-header">
+            <div class="avatar-group">
+              <img src="https://api.dicebear.com/7.x/notionists/svg?seed=Dr.Sarah&backgroundColor=d1d4f9" alt="Dr. Sarah" class="avatar" />
+            </div>
+            <div>
+              <div class="card-label">Next available</div>
+              <div class="card-name">Dr. Sarah Mitchell, MD</div>
+              <div class="card-specialty">Rheumatology · Fibromyalgia Specialist</div>
+            </div>
+          </div>
+          <div class="card-slots">
+            <div class="slot active">Today 2:00 PM</div>
+            <div class="slot">Today 4:30 PM</div>
+            <div class="slot">Tomorrow 10:00 AM</div>
+          </div>
+          <a href="#book" class="btn btn-primary w-full">Book This Slot</a>
+        </div>
+        <div class="hero-blob"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section-pad" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-content">
+          <span class="section-label">About Fibromyalgia</span>
+          <h2>You're Not Imagining It. And You're Not Alone.</h2>
+          <p>Fibromyalgia is a complex chronic condition affecting over <strong>4 million Americans</strong>, causing widespread pain, fatigue, sleep problems, and cognitive difficulties — often called "fibro fog."</p>
+          <p>Despite being one of the most common musculoskeletal conditions, it is frequently misunderstood or dismissed. At FibroHealth, we take your symptoms seriously and build a care plan around <em>you</em>.</p>
+          <ul class="check-list">
+            <li>Personalized, evidence-based treatment plans</li>
+            <li>Multidisciplinary team approach</li>
+            <li>Ongoing monitoring and adjustments</li>
+            <li>Same-week appointments available</li>
+          </ul>
+        </div>
+        <div class="about-stats">
+          <div class="stat-card purple">
+            <div class="stat-number">4M+</div>
+            <div class="stat-label">Americans live with fibromyalgia</div>
+          </div>
+          <div class="stat-card teal">
+            <div class="stat-number">5 yrs</div>
+            <div class="stat-label">Average time to correct diagnosis</div>
+          </div>
+          <div class="stat-card blue">
+            <div class="stat-number">80%</div>
+            <div class="stat-label">Of patients are women</div>
+          </div>
+          <div class="stat-card green">
+            <div class="stat-number">3×</div>
+            <div class="stat-label">Better outcomes with specialist care</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services section-pad bg-light" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">What We Offer</span>
+        <h2>Comprehensive Virtual Care</h2>
+        <p>From diagnosis to day-to-day management, we cover every dimension of fibromyalgia care — all online.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon purple-bg">🩺</div>
+          <h3>Initial Evaluation</h3>
+          <p>A thorough 60-minute consultation to review your history, symptoms, and prior treatments. We listen — fully.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon teal-bg">💊</div>
+          <h3>Medication Management</h3>
+          <p>Evidence-based pharmacological options reviewed and prescribed by our licensed physicians. No guesswork.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon blue-bg">🧠</div>
+          <h3>Cognitive & Mental Health</h3>
+          <p>Fibro fog, anxiety, and depression are real. Our integrated mental health team helps you reclaim mental clarity.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon orange-bg">🏃</div>
+          <h3>Physical Therapy Guidance</h3>
+          <p>Personalized low-impact exercise plans and movement coaching designed specifically for fibromyalgia patients.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon green-bg">🥗</div>
+          <h3>Nutrition Counseling</h3>
+          <p>Anti-inflammatory diet guidance and nutritional support to reduce flares and improve overall wellbeing.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon pink-bg">📋</div>
+          <h3>Ongoing Management</h3>
+          <p>Regular follow-ups, symptom tracking, and plan adjustments. We're with you long-term, not just at diagnosis.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how-it-works section-pad" id="how-it-works">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">The Process</span>
+        <h2>Getting Started Is Simple</h2>
+        <p>From your first click to your first appointment — we make it effortless.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-number">01</div>
+          <div class="step-content">
+            <h3>Book Your Free Consultation</h3>
+            <p>Choose a time that works for you. We offer early morning, daytime, and evening slots across all time zones.</p>
+          </div>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step">
+          <div class="step-number">02</div>
+          <div class="step-content">
+            <h3>Meet Your Specialist</h3>
+            <p>Connect face-to-face via our secure video platform. Your specialist will take time to understand your full picture.</p>
+          </div>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step">
+          <div class="step-number">03</div>
+          <div class="step-content">
+            <h3>Receive Your Care Plan</h3>
+            <p>Within 24 hours, get a personalized treatment plan with prescriptions, referrals, and follow-up scheduling.</p>
+          </div>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step">
+          <div class="step-number">04</div>
+          <div class="step-content">
+            <h3>Ongoing Support</h3>
+            <p>Message your care team anytime, adjust your plan as needed, and access our patient resources library 24/7.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section class="team section-pad bg-light" id="team">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Our Specialists</span>
+        <h2>Meet Your Care Team</h2>
+        <p>Our physicians and specialists are among the most experienced fibromyalgia practitioners in the country.</p>
+      </div>
+      <div class="team-grid">
+        <div class="team-card">
+          <div class="team-photo">
+            <img src="https://api.dicebear.com/7.x/notionists/svg?seed=SarahMitchell&backgroundColor=d1d4f9" alt="Dr. Sarah Mitchell" />
+          </div>
+          <div class="team-info">
+            <h3>Dr. Sarah Mitchell, MD</h3>
+            <div class="team-specialty">Rheumatology</div>
+            <p>Board-certified rheumatologist with 15+ years specializing in fibromyalgia and chronic pain conditions.</p>
+            <div class="team-tags">
+              <span>Fibromyalgia</span>
+              <span>Chronic Pain</span>
+              <span>Autoimmune</span>
+            </div>
+          </div>
+        </div>
+        <div class="team-card">
+          <div class="team-photo teal">
+            <img src="https://api.dicebear.com/7.x/notionists/svg?seed=JamesChen&backgroundColor=ccfbf1" alt="Dr. James Chen" />
+          </div>
+          <div class="team-info">
+            <h3>Dr. James Chen, MD</h3>
+            <div class="team-specialty">Pain Medicine</div>
+            <p>Interventional pain specialist focused on integrative approaches that reduce reliance on opioids.</p>
+            <div class="team-tags">
+              <span>Pain Management</span>
+              <span>Integrative</span>
+              <span>Sleep</span>
+            </div>
+          </div>
+        </div>
+        <div class="team-card">
+          <div class="team-photo blue">
+            <img src="https://api.dicebear.com/7.x/notionists/svg?seed=AmandaRogers&backgroundColor=dbeafe" alt="Dr. Amanda Rogers" />
+          </div>
+          <div class="team-info">
+            <h3>Dr. Amanda Rogers, PhD</h3>
+            <div class="team-specialty">Clinical Psychology</div>
+            <p>Cognitive behavioral therapy expert specializing in chronic illness, fibro fog, and pain-related anxiety.</p>
+            <div class="team-tags">
+              <span>CBT</span>
+              <span>Anxiety</span>
+              <span>Fibro Fog</span>
+            </div>
+          </div>
+        </div>
+        <div class="team-card">
+          <div class="team-photo green">
+            <img src="https://api.dicebear.com/7.x/notionists/svg?seed=MarcusPatel&backgroundColor=dcfce7" alt="Marcus Patel" />
+          </div>
+          <div class="team-info">
+            <h3>Marcus Patel, DPT</h3>
+            <div class="team-specialty">Physical Therapy</div>
+            <p>Doctor of Physical Therapy specializing in low-impact rehabilitation and movement therapy for chronic pain.</p>
+            <div class="team-tags">
+              <span>Exercise</span>
+              <span>Rehabilitation</span>
+              <span>Movement</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials section-pad" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Patient Stories</span>
+        <h2>Real People, Real Results</h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card featured">
+          <div class="stars">★★★★★</div>
+          <blockquote>"After 7 years of being dismissed by doctors, FibroHealth was the first clinic that actually listened. Within 3 months I had my first pain-free week in years. I can't express how much this has changed my life."</blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background:#ede9fe;">L</div>
+            <div>
+              <div class="author-name">Lauren K.</div>
+              <div class="author-meta">Patient since 2024 · Fibromyalgia + CFS</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <blockquote>"The virtual format made it possible for me to get specialist care even on bad flare days. Dr. Mitchell is incredible — she actually reads my symptom logs before each appointment."</blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background:#ccfbf1;">R</div>
+            <div>
+              <div class="author-name">Rachel M.</div>
+              <div class="author-meta">Patient since 2023</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <blockquote>"I was skeptical about virtual care but it's genuinely better. I don't have to drive 2 hours on a day when I can barely get out of bed. The care is just as thorough, if not more so."</blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background:#dbeafe;">T</div>
+            <div>
+              <div class="author-name">Thomas B.</div>
+              <div class="author-meta">Patient since 2024</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSURANCE -->
+  <section class="insurance section-pad bg-light">
+    <div class="container">
+      <div class="insurance-inner">
+        <div class="insurance-text">
+          <span class="section-label">Insurance & Pricing</span>
+          <h2>Accessible Care, Transparent Pricing</h2>
+          <p>We accept most major insurance plans and offer self-pay options with transparent, upfront pricing. No surprise bills.</p>
+          <ul class="check-list">
+            <li>Most PPO and HMO plans accepted</li>
+            <li>Medicare and Medicaid accepted</li>
+            <li>Self-pay from $99/visit</li>
+            <li>Flexible payment plans available</li>
+            <li>HSA/FSA eligible</li>
+          </ul>
+          <a href="#book" class="btn btn-primary">Check Your Coverage →</a>
+        </div>
+        <div class="insurance-logos">
+          <div class="insurance-label">We accept insurance from</div>
+          <div class="insurer-grid">
+            <div class="insurer">Blue Cross<br/>Blue Shield</div>
+            <div class="insurer">Aetna</div>
+            <div class="insurer">United<br/>Healthcare</div>
+            <div class="insurer">Cigna</div>
+            <div class="insurer">Humana</div>
+            <div class="insurer">Medicare</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq section-pad" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Common Questions</span>
+        <h2>Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Is virtual care as effective as in-person care for fibromyalgia?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Yes. Multiple studies show that telehealth is equally effective for fibromyalgia management. Because fibromyalgia doesn't require physical procedures, most of the care — evaluation, prescription management, therapy, and counseling — translates perfectly to a virtual format. Many patients find it easier to be consistent with appointments when they don't need to travel.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            What do I need for my first appointment?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Just a device with a camera (phone, tablet, or computer) and a reliable internet connection. We'll send you a short intake form to fill out before your appointment so your specialist can review your history in advance. No special equipment needed.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Can you prescribe medications virtually?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Yes. Our licensed physicians can prescribe FDA-approved medications for fibromyalgia (such as duloxetine, milnacipran, and pregabalin) in all 50 states. Prescriptions are sent electronically to your preferred pharmacy. Note that controlled substances require additional requirements per DEA regulations.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            How quickly can I get an appointment?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Most patients get a same-week appointment. We offer morning, afternoon, and evening slots seven days a week. Urgent appointments are sometimes available the same day — just select "Urgent" when booking and we'll do our best to accommodate you.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Do you treat other conditions alongside fibromyalgia?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>We specialize in fibromyalgia but are experienced with common co-occurring conditions including chronic fatigue syndrome (ME/CFS), IBS, migraines, TMJ, anxiety, depression, and sleep disorders. If you have a condition outside our scope, we'll refer you to a trusted partner.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Is my health information private and secure?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Absolutely. FibroHealth is fully HIPAA-compliant. We use end-to-end encrypted video, secure messaging, and encrypted data storage. Your health information is never sold or shared without your explicit consent.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOK / CONTACT -->
+  <section class="book section-pad bg-purple" id="book">
+    <div class="container">
+      <div class="book-inner">
+        <div class="book-text">
+          <span class="section-label light">Get Started</span>
+          <h2>Book Your Free Consultation</h2>
+          <p>Your first consultation is free — no credit card required. Let's talk about how we can help you feel better.</p>
+          <div class="book-features">
+            <div class="book-feature">✓ Free 30-minute consultation</div>
+            <div class="book-feature">✓ No insurance required to get started</div>
+            <div class="book-feature">✓ Secure, private video platform</div>
+            <div class="book-feature">✓ Cancel or reschedule anytime</div>
+          </div>
+        </div>
+        <form class="book-form" id="book-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">First Name</label>
+              <input type="text" id="fname" name="fname" placeholder="Jane" required />
+            </div>
+            <div class="form-group">
+              <label for="lname">Last Name</label>
+              <input type="text" id="lname" name="lname" placeholder="Doe" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="jane@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="(555) 000-0000" />
+          </div>
+          <div class="form-group">
+            <label for="state">State</label>
+            <select id="state" name="state" required>
+              <option value="" disabled selected>Select your state</option>
+              <option>Alabama</option><option>Alaska</option><option>Arizona</option><option>Arkansas</option>
+              <option>California</option><option>Colorado</option><option>Connecticut</option><option>Delaware</option>
+              <option>Florida</option><option>Georgia</option><option>Hawaii</option><option>Idaho</option>
+              <option>Illinois</option><option>Indiana</option><option>Iowa</option><option>Kansas</option>
+              <option>Kentucky</option><option>Louisiana</option><option>Maine</option><option>Maryland</option>
+              <option>Massachusetts</option><option>Michigan</option><option>Minnesota</option><option>Mississippi</option>
+              <option>Missouri</option><option>Montana</option><option>Nebraska</option><option>Nevada</option>
+              <option>New Hampshire</option><option>New Jersey</option><option>New Mexico</option><option>New York</option>
+              <option>North Carolina</option><option>North Dakota</option><option>Ohio</option><option>Oklahoma</option>
+              <option>Oregon</option><option>Pennsylvania</option><option>Rhode Island</option><option>South Carolina</option>
+              <option>South Dakota</option><option>Tennessee</option><option>Texas</option><option>Utah</option>
+              <option>Vermont</option><option>Virginia</option><option>Washington</option><option>West Virginia</option>
+              <option>Wisconsin</option><option>Wyoming</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">What brings you to FibroHealth? (optional)</label>
+            <textarea id="message" name="message" rows="3" placeholder="Tell us a bit about your symptoms or what you're looking for..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-white btn-lg w-full">Request My Free Consultation →</button>
+          <p class="form-note">By submitting, you agree to our <a href="#">Privacy Policy</a> and <a href="#">Terms of Service</a>. We'll never share your information.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <span class="logo-icon">✦</span>
+            FibroHealth
+          </a>
+          <p>Expert virtual care for fibromyalgia patients across the United States. Compassionate, evidence-based, and always available.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Twitter">𝕏</a>
+            <a href="#" aria-label="Instagram">📸</a>
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>Services</h4>
+            <a href="#services">Initial Evaluation</a>
+            <a href="#services">Medication Management</a>
+            <a href="#services">Mental Health</a>
+            <a href="#services">Physical Therapy</a>
+            <a href="#services">Nutrition Counseling</a>
+          </div>
+          <div class="footer-col">
+            <h4>Company</h4>
+            <a href="#about">About Us</a>
+            <a href="#team">Our Team</a>
+            <a href="#testimonials">Patient Stories</a>
+            <a href="#">Careers</a>
+            <a href="#">Press</a>
+          </div>
+          <div class="footer-col">
+            <h4>Contact</h4>
+            <a href="mailto:hello@fibrohealth.com">hello@fibrohealth.com</a>
+            <a href="tel:+18005550123">1-800-555-0123</a>
+            <a href="#">Patient Portal</a>
+            <a href="#">Provider Login</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 FibroHealth, Inc. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">HIPAA Notice</a>
+          <a href="#">Accessibility</a>
+        </div>
+        <p class="disclaimer">FibroHealth provides telehealth services and does not replace emergency medical care. If you are experiencing a medical emergency, call 911.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SUCCESS TOAST -->
+  <div class="toast" id="toast">
+    <span class="toast-icon">✓</span>
+    <div>
+      <strong>Request received!</strong>
+      <p>We'll be in touch within 1 business day.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
